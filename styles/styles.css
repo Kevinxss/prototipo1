@@ -1,0 +1,148 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Estilos Globales --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Botones --- */
+.boton {
+    text-decoration: none;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.botonPrimario {
+    background-color: #007bff;
+    color: white;
+}
+.botonPrimario:hover {
+    background-color: #0056b3;
+}
+
+.botonGrande {
+    padding: 15px 30px;
+    font-size: 1.2em;
+}
+
+/* --- Barra de Navegación (para Index) --- */
+.barraNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+.marcaNav { /* Antes .navbar-brand */
+    font-size: 1.5em;
+    color: #007bff;
+}
+.enlacesNav { /* Antes .navbar-links */
+    display: flex;
+    align-items: center;
+}
+
+/* --- Sección Portada (para Index) --- */
+.portada { /* Antes .hero */
+    background-color: #e9ecef;
+    text-align: center;
+    padding: 80px 20px;
+}
+.portadaContenido { /* Antes .hero-container */
+    max-width: 800px;
+    margin: 0 auto;
+}
+.portadaContenido h1 {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    color: #212529;
+}
+.portadaContenido p {
+    font-size: 1.2em;
+    color: #495057;
+    margin-bottom: 30px;
+}
+
+/* --- Sección Iconos (para Index) --- */
+.seccionIconos { /* Antes .features */
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.iconoItem { /* Antes .feature-item */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    flex-basis: 300px;
+}
+
+/* --- Pie de Página (para Index) --- */
+.piePagina { /* Antes .footer */
+    text-align: center;
+    padding: 20px;
+    background-color: #343a40;
+    color: #f8f9fa;
+    margin-top: 40px;
+}
+
+/* --- Estilos para Login (login.html) --- */
+.cajaLogin { /* Antes .login-container */
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.cajaLogin h1 {
+    text-align: center;
+    color: #007bff;
+}
+.cajaLogin form {
+    display: flex;
+    flex-direction: column;
+}
+.cajaLogin label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.cajaLogin input[type="email"],
+.cajaLogin input[type="password"] {
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+.cajaLogin button {
+    margin-top: 25px;
+    padding: 12px;
+    font-size: 1.1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cajaLogin button:hover {
+    background-color: #0056b3;
+}

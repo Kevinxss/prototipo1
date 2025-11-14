@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../styles/style1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Paquete - Celeris</title>
+</head>
+<body>
+    <header>
+        <a href="recepcion.html" class="logo">Celeris</a>
+        <nav>
+            <ul>
+                <li><a href="recepcion.html">Cancelar operación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h1>Registrar Nuevo Paquete</h1>
+
+            <form action="registrar_paquete.php" method="post">
+                
+                <div class="form-group">
+                    <label for="peso">Peso (kg):</label>
+                    <input type="number" step="0.001" min="0" id="peso" name="peso_kg" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dimensionx">Dimension X (cm):</label>
+                        <input type="number" step="0.001" min="0" id="dimensionx" name="dimensionX_cm" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dimensiony">Dimension Y (cm):</label>
+                        <input type="number" step="0.001" min="0" id="dimensiony" name="dimensionY_cm" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dimensionz">Dimension Z (cm):</label>
+                        <input type="number" step="0.001" min="0" id="dimensionz" name="dimensionZ_cm" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="contenido">Contenido:</label>
+                    <input type="text" name="contenido" id="contenido" required>
+                </div>
+
+                <div class="form-group-inline">
+                    <input type="checkbox" id="fragil" name="fragil" value="1">
+                    <label for="fragil">¿Es frágil?</label>
+                </div>
+                <br>
+
+                <button type="submit" class="btn btn-block">Confirmar Paquete</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

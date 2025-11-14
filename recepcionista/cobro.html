@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../styles/style1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sección de Cobro - Celeris</title>
+</head>
+<body>
+    <header>
+        <a href="recepcion.html" class="logo">Celeris</a>
+        <nav>
+            <ul>
+                <li><a href="recepcion.html">Cancelar operación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h1>Realizar Cobro</h1>
+        
+            <form action="generar_factura.php" method="POST">
+                
+                <div class="form-group">
+                    <label for="id_paquete">ID Registro Paquete:</label>
+                    <input type="number" id="id_paquete" name="id_registro_paquete" value="1" required> 
+                </div>
+
+                <hr>
+
+                <div class="form-group">
+                    <label>Cantidad a pagar:</label>
+                    <input type="text" name="total_a_pagar_display" value="$150.00" disabled>
+                    <input type="hidden" name="total_a_pagar" value="150.00">
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo_pago">Tipo de pago:</label>
+                    <select id="tipo_pago" name="tipo_pago" required>
+                        <option value="" disabled selected>Seleccione (tarjeta/efectivo)</option>
+                        <option value="tarjeta">Tarjeta</option>
+                        <option value="efectivo">Efectivo</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cantidad_pagada">Cantidad pagada:</label>
+                    <input type="number" id="cantidad_pagada" name="cantidad_pagada" 
+                           placeholder="Cantidad que entrega el cliente" 
+                           step="0.01" min="0" required>
+                </div>
+
+                <button type="submit" class="btn btn-block">
+                    Confirmado y generar factura
+                </button>
+                
+            </form>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* --- Variables de Color (basado en tu imagen) --- */
+:root {
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+    --dark-text: #333;
+    --body-text: #555;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --border-color: #ccc;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Reseteo Básico y Estilos Globales --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--body-text);
+    line-height: 1.6;
+}
+
+/* --- Encabezado --- */
+header {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* --- Contenedor Principal --- */
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* --- Tarjetas (para formularios y dashboard) --- */
+.card {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 2.5rem;
+}
+
+.card h1 {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    color: var(--dark-text);
+    text-align: center;
+}
+
+/* --- Formularios --- */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+/* Estilo para inputs y selects */
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
+.form-group input[type="password"],
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Para inputs deshabilitados */
+.form-group input:disabled {
+    background-color: #eee;
+    cursor: not-allowed;
+}
+
+/* Para alinear checkboxes */
+.form-group-inline {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-group-inline input[type="checkbox"] {
+    width: auto;
+}
+
+/* Para poner campos lado a lado */
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-row .form-group {
+    flex: 1; /* Ocupan el mismo espacio */
+}
+
+/* --- Botones --- */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 0.8rem 1.6rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Botón de ancho completo */
+.btn-block {
+    width: 100%;
+}
+
+
+/* --- Estilos del Dashboard (recepcion.html) --- */
+.dashboard-actions {
+    display: grid;
+    /* Crea columnas automáticas que se ajustan */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.action-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    font-weight: 600;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-5px); /* Efecto de levantar */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 1.5rem 0;
+}
+/* --- Añadir al final de styles.css --- */
+
+/* Estilo para botones secundarios (como 'Reiniciar') */
+.btn-secondary {
+    background-color: var(--body-text);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--dark-text);
+}
+
+/* Contenedor para alinear botones del formulario */
+.form-buttons {
+    display: flex;
+    justify-content: flex-end; /* Alinea a la derecha */
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
